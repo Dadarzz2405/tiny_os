@@ -6,4 +6,4 @@ if [ -z "$bios_img" ]; then
   exit 1
 fi
 
-qemu-system-x86_64 -drive format=raw,file="$bios_img"
+qemu-system-x86_64 -drive format=raw,file="$bios_img" -vga std
